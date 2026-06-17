@@ -1,0 +1,18 @@
+{
+  "name": "vibevote",
+  "owner": {
+    "name": "Vibe Vote",
+    "url": "https://vibevote.ai"
+  },
+  "description": "Vibe Vote for Claude Code: a would-you-rather in your dead air.",
+  "plugins": [
+    {
+      "name": "vibevote",
+      "source": "./claude-code-plugin",
+      "description": "Detects when Claude is working (hooks) and serves a one-tap would-you-rather in a side pane via the vibevote CLI.",
+      "homepage": "https://vibevote.ai",
+      "license": "SEE LICENSE",
+      "keywords": ["game", "would-you-rather", "vote", "dead-air"]
+    }
+  ]
+}

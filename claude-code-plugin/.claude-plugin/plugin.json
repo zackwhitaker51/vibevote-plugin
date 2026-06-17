@@ -1,0 +1,15 @@
+{
+  "name": "vibevote",
+  "displayName": "Vibe Vote",
+  "version": "0.1.0",
+  "description": "A would-you-rather in your dead air. Hooks detect when Claude is working so the game (run `npx vibevote` in a side pane) only shows up while you wait.",
+  "author": {
+    "name": "Vibe Vote",
+    "url": "https://vibevote.ai"
+  },
+  "homepage": "https://vibevote.ai",
+  "repository": "https://github.com/zackwhitaker51/vibevote",
+  "license": "SEE LICENSE",
+  "keywords": ["game", "would-you-rather", "vote", "dead-air", "vibevote"],
+  "hooks": "./hooks/hooks.json"
+}
